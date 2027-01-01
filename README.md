@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0035-search-insert-position](https://github.com/swayamshoubinsahoo/leetcode-solutions/tree/master/0035-search-insert-position) |
+| [0069-sqrtx](https://github.com/swayamshoubinsahoo/leetcode-solutions/tree/master/0069-sqrtx) |
 | [0278-first-bad-version](https://github.com/swayamshoubinsahoo/leetcode-solutions/tree/master/0278-first-bad-version) |
 ## Two Pointers
 |  |
@@ -61,4 +62,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/swayamshoubinsahoo/leetcode-solutions/tree/master/0278-first-bad-version) |
+## Math
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/swayamshoubinsahoo/leetcode-solutions/tree/master/0069-sqrtx) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/swayamshoubinsahoo/leetcode-solutions/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
